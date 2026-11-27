@@ -99,13 +99,6 @@ node scripts/test-docx-parser.mjs
 
 ---
 
-## Tùy chỉnh nhanh
-
-- **Thông tin tác giả & Email chân trang**: Chỉnh sửa trong [src/config/siteConfig.ts](src/config/siteConfig.ts).
-- **Tài khoản ngân hàng VietQR (mục Ủng hộ)**: Chỉnh sửa `vietQrBankId`, `accountNumber`, `accountHolder` trong [src/config/donateConfig.ts](src/config/donateConfig.ts).
-
----
-
 ## Cấu trúc thư mục
 
 ```text
