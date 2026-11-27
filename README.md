@@ -33,10 +33,6 @@
   - Hiệu ứng pháo giấy ăn mừng, xem lại chi tiết câu Đúng / Đúng 1 phần / Sai / Chưa làm và **Bảng xếp hạng** theo điểm cao nhất của từng thí sinh.
 - **Thống kê điểm cá nhân**: Lịch sử làm bài kèm biểu đồ xu hướng điểm và phân bố mức điểm.
 
-### Quản trị hệ thống (`/admin`)
-- Tài khoản quản trị mặc định: **`admin`** / mật khẩu **`admin`** (đăng nhập được ở cả tab Học sinh và Giáo viên).
-- Tổng quan tài nguyên máy chủ & cơ sở dữ liệu, quản lý người dùng (phân quyền/xóa), quản lý đề thi, lượt nộp bài, nhật ký đăng nhập, lịch sử ủng hộ nội bộ và **Trình duyệt Database SQLite** trực tiếp (xem schema, lọc dòng, xuất JSON).
-
 ### Trải nghiệm chung
 - **Light Mode & Dark Mode** đồng bộ trên toàn bộ các trang.
 - **Hộp thông báo (Notification Bell)**: Tự động ghi nhận các thay đổi (tạo/sửa/xóa đề, nộp bài, cập nhật hồ sơ, đổi mật khẩu, cài đặt).
